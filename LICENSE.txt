@@ -1,0 +1,45 @@
+ # Permission and Code Usage Notice
+
+**Original source:** loyal_08_ 
+**Authorized project:** Neon Client  
+**Authorized maintainer:** Loyal Blue  
+**Repository:** https://github.com/LoyalEurofighter/Neon-Client
+
+## 1. Permission from loyal_08_
+
+I, sub5larp, grant Loyal Blue and the Neon Client project permission to access, use, modify, and incorporate the code and materials that I personally created or have the legal authority to license.
+
+This permission includes using those contributions in the Neon Client project and its public GitHub repository:
+
+https://github.com/LoyalEurofighter/Neon-Client
+
+## 2. Original Gooba Client code
+
+The Gooba Client source contains work attributed from loyal_08_
+
+This notice does claim that loyal_08_ is the original author or copyright holder of the Gooba Client. Permission from loyal_08_ applies only to contributions and rights that loyal_08_ is legally entitled to grant.
+
+
+## 3. Credit requirement
+
+Any distributed Neon Client build containing sub5larp's licensed contributions must include a `credits.txt` file containing at least:
+
+- Source loyal_08_
+Credits must remain readable and must not be removed from distributed builds.
+
+## 4. Authorized repository
+
+Loyal Blue and the Neon Client project are authorized to use loyal_08_'s licensed contributions in the following repository:
+
+https://github.com/LoyalEurofighter/Neon-Client
+
+This permission does not automatically grant ownership of the repository or rights to third-party code contained in it.
+
+
+## 5. Confirmation
+
+This notice is valid only when approved by loyal_08_ 
+**Licensor:** loayl_08_
+**Authorized project:** Neon Client  
+**Authorized maintainer:** Loyal Blue  
+**Date:** 14 December 2026
